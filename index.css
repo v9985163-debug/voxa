@@ -159,17 +159,43 @@ header {
                 }
             }
         }
+    }
+    
+            .quote {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 4rem;
+
+                P {
+                    margin: 0;
+                }
+
+                .need {
+                    color:rgb(221, 140, 42);
+                    text-indent: 7rem;
+                    width: fit-content;
+                }
+
+                .text2 {
+                    font-size: 30px;
+                    color:#000000;
+                    text-indent: 7rem;
+                    width: fit-content;
+                }
+
+                .new_color {
+                    color:rgb(66, 65, 64);
+                }
+            }
+
 
         .preview img {
             width: 500px;
             height: 500px;
             padding: 1rem 12rem;
         }
-
-    }
-
-
-
+    
 
 span {
     color: #ffffff;
@@ -178,23 +204,22 @@ span {
     .model-list { 
         display: flex;
         gap: 1rem;
-
-        .need {
-            color:rgb(221, 140, 42);
-        }
- 
-        .text2 {
-            font-size: 30px;
-            color:#000000;
-        
-        }
-
-        .new_color {
-            color:rgb(66, 65, 64);
-        }
+  
 
         .model_watch:nth-child(1) {
             background: center / cover no-repeat url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMr64q82pZntqexQEq7gRQ8a7PrJYCqqI_ZHyTQ1-X_g&s=10);
+        }
+
+        .model_watch:nth-child(2) {
+            background: center / cover no-repeat url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLFVNU_RmShrLjsNn5S0eKr5Vefa5AN-05keo9J-xNt8BQbR1GFLiVKmr&s=10);
+        }
+
+        .model_watch:nth-child(3) {
+            background: center / cover no-repeat url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlWNxeVyjY5OI3DTyqpCqMsVbooMIqzIqLZMiDBOXfZQ&s);
+        }
+
+        .model_watch:nth-child(4) {
+            background: center / cover no-repeat url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBSos8fCpzCbr1MadXjJjkO_z-AQ0AayLW5tJVLeM1Wg&s=10);
         }
 
         .model_watch {
@@ -208,6 +233,7 @@ span {
             img {
                 width: 100%;
                 height: 100%;
+                border-radius: 1rem;
             }
 
             .info {
@@ -225,7 +251,7 @@ span {
                 position: absolute;
                 bottom: 0;
                 background: linear-gradient(#00000000, #fad8b1);
-                color: white;
+                color: rgb(36, 34, 34);
                 
                 .header1 {
                     background: transparent;
