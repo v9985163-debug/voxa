@@ -320,6 +320,7 @@ span {
                 color:rgb(221, 140, 42);
                 text-indent: 2rem;
                 width: fit-content;
+                margin: 6rem 6rem;
             }
 
             .big-text{
@@ -327,11 +328,47 @@ span {
                 color:#000000;
                 text-indent: 2rem;
                 width: fit-content;
+                margin: -6rem -6rem;
             }
 
             .new-color1 {
                 color:rgb(66, 65, 64);
             }
-            
+        }
+
+        .watch_buy{
+            display: flex;
+            justify-content: space-between;  
+            align-items: center;  
+            padding: 2rem;  
+
+            img {
+                width: 400px;
+                height: 600px;
+                object-fit: cover;  
+            }   
+
+            .price {
+                font-size: 100px;
+            }
+
+            .buy_it{
+                display: flex;
+                width: 100px;
+                height: 30px;
+                text-decoration: none;
+                border-radius: 3rem;
+                padding: .5rem .9rem;
+                background: rgb(0, 0, 0);
+                color: rgb(255, 255, 255);
+                opacity: .8;
+                transition: opacity .5s ease-in-out;
+                align-items: center;
+
+                &:hover {
+                    opacity: 1;
+                }  
+            }
         }
     }
+   
